@@ -1,0 +1,13 @@
+{
+  "name": "typing-tech",
+  "version": "1.0.0",
+  "description": "A small personal WhatsApp command bot for TYPING-TECH",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.6.0"
+  }
+}
